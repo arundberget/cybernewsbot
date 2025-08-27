@@ -1,0 +1,22 @@
+{
+  "name": "cybernewsbot",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "discord.js": "^14.21.0",
+    "dotenv": "^16.6.1",
+    "node-cron": "^4.2.0",
+    "node-fetch": "^3.3.2",
+    "oracledb": "^6.8.0",
+    "pg": "^8.16.3",
+    "rss-parser": "^3.13.0"
+  }
+}
