@@ -10,7 +10,7 @@ It keeps members up to date on current events, threats, and research without nee
   Pulls articles from trusted RSS feeds like *The Hacker News* (more feeds can be added as needed).
 
 - **Posts on a Schedule**
-  Shares a fresh article every day at **3:00 PM** to keep the community informed.
+  Shares a fresh article every day at **8:00 AM** to keep the community informed.
 
 - **No Duplicate Posts**
   Tracks what's already been posted so the same article never appears twice.
